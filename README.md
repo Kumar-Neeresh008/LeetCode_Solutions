@@ -44,4 +44,5 @@
 |  |
 | ------- |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3019-number-of-changing-keys](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3019-number-of-changing-keys) |
 <!---LeetCode Topics End-->
