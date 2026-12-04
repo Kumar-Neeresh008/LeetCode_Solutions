@@ -49,6 +49,7 @@
 | ------- |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3019-number-of-changing-keys](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3019-number-of-changing-keys) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
@@ -64,4 +65,8 @@
 | ------- |
 | [3033-modify-the-matrix](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3033-modify-the-matrix) |
 | [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3070-count-submatrices-with-top-left-element-and-sum-less-than-k) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
