@@ -24,12 +24,14 @@
 | [3028-ant-on-the-boundary](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3028-ant-on-the-boundary) |
 | [3033-modify-the-matrix](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3033-modify-the-matrix) |
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
+| [3046-split-the-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3046-split-the-array) |
 | [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3070-count-submatrices-with-top-left-element-and-sum-less-than-k) |
 ## Hash Table
 |  |
 | ------- |
 | [3002-maximum-size-of-a-set-after-removals](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3002-maximum-size-of-a-set-after-removals) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3046-split-the-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3046-split-the-array) |
 ## Greedy
 |  |
 | ------- |
@@ -40,6 +42,7 @@
 |  |
 | ------- |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3046-split-the-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3046-split-the-array) |
 ## Number Theory
 |  |
 | ------- |
