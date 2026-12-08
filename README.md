@@ -18,6 +18,7 @@
 ## Array
 |  |
 | ------- |
+| [2256-minimum-average-difference](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2256-minimum-average-difference) |
 | [3002-maximum-size-of-a-set-after-removals](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3002-maximum-size-of-a-set-after-removals) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3012-minimize-length-of-array-using-operations](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3012-minimize-length-of-array-using-operations) |
@@ -64,6 +65,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [2256-minimum-average-difference](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2256-minimum-average-difference) |
 | [3028-ant-on-the-boundary](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3028-ant-on-the-boundary) |
 | [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3070-count-submatrices-with-top-left-element-and-sum-less-than-k) |
 ## Matrix
