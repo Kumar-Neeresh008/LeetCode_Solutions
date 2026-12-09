@@ -28,6 +28,7 @@
 | [3046-split-the-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3046-split-the-array) |
 | [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3070-count-submatrices-with-top-left-element-and-sum-less-than-k) |
 | [3131-find-the-integer-added-to-array-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3131-find-the-integer-added-to-array-i) |
+| [3151-special-array-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3151-special-array-i) |
 ## Hash Table
 |  |
 | ------- |
