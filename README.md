@@ -20,6 +20,7 @@
 ## Array
 |  |
 | ------- |
+| [0848-shifting-letters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/0848-shifting-letters) |
 | [2256-minimum-average-difference](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2256-minimum-average-difference) |
 | [3002-maximum-size-of-a-set-after-removals](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3002-maximum-size-of-a-set-after-removals) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -61,6 +62,7 @@
 ## String
 |  |
 | ------- |
+| [0848-shifting-letters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/0848-shifting-letters) |
 | [1844-replace-all-digits-with-characters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -77,6 +79,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0848-shifting-letters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/0848-shifting-letters) |
 | [2256-minimum-average-difference](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2256-minimum-average-difference) |
 | [3028-ant-on-the-boundary](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3028-ant-on-the-boundary) |
 | [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3070-count-submatrices-with-top-left-element-and-sum-less-than-k) |
