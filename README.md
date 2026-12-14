@@ -70,6 +70,7 @@
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3019-number-of-changing-keys](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3019-number-of-changing-keys) |
 | [3110-score-of-a-string](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3110-score-of-a-string) |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3174-clear-digits](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3174-clear-digits) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
@@ -77,6 +78,7 @@
 | ------- |
 | [3028-ant-on-the-boundary](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3028-ant-on-the-boundary) |
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3174-clear-digits](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3174-clear-digits) |
 ## Prefix Sum
 |  |
