@@ -35,6 +35,7 @@
 | [3151-special-array-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3151-special-array-i) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+| [3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
@@ -51,6 +52,7 @@
 | [3012-minimize-length-of-array-using-operations](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3012-minimize-length-of-array-using-operations) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
+| [3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting
 |  |
@@ -102,6 +104,7 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii) |
 ## Sorting
 |  |
 | ------- |
