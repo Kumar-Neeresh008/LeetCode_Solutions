@@ -47,6 +47,7 @@
 ## Greedy
 |  |
 | ------- |
+| [1529-minimum-suffix-flips](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/1529-minimum-suffix-flips) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3002-maximum-size-of-a-set-after-removals](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3002-maximum-size-of-a-set-after-removals) |
 | [3012-minimize-length-of-array-using-operations](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3012-minimize-length-of-array-using-operations) |
@@ -68,6 +69,7 @@
 | ------- |
 | [0848-shifting-letters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/0848-shifting-letters) |
 | [1446-consecutive-characters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/1446-consecutive-characters) |
+| [1529-minimum-suffix-flips](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/1529-minimum-suffix-flips) |
 | [1844-replace-all-digits-with-characters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
