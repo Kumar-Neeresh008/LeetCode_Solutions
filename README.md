@@ -37,6 +37,7 @@
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3206-alternating-groups-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3206-alternating-groups-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
@@ -127,4 +128,5 @@
 |  |
 | ------- |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+| [3206-alternating-groups-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3206-alternating-groups-i) |
 <!---LeetCode Topics End-->
