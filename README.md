@@ -79,6 +79,7 @@
 | [3110-score-of-a-string](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3110-score-of-a-string) |
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3174-clear-digits](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3174-clear-digits) |
+| [3210-find-the-encrypted-string](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3210-find-the-encrypted-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
