@@ -11,6 +11,7 @@
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3012-minimize-length-of-array-using-operations](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3012-minimize-length-of-array-using-operations) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Stack
 |  |
@@ -91,6 +92,7 @@
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3174-clear-digits](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3174-clear-digits) |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -133,4 +135,8 @@
 | ------- |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3206-alternating-groups-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3206-alternating-groups-i) |
+## Game Theory
+|  |
+| ------- |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 <!---LeetCode Topics End-->
