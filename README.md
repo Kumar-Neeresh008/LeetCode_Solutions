@@ -46,6 +46,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [3002-maximum-size-of-a-set-after-removals](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3002-maximum-size-of-a-set-after-removals) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3046-split-the-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3046-split-the-array) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3223-minimum-length-of-string-after-operations](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3223-minimum-length-of-string-after-operations) |
@@ -57,6 +58,7 @@
 | [3002-maximum-size-of-a-set-after-removals](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3002-maximum-size-of-a-set-after-removals) |
 | [3012-minimize-length-of-array-using-operations](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3012-minimize-length-of-array-using-operations) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -64,6 +66,7 @@
 |  |
 | ------- |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3046-split-the-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3046-split-the-array) |
 | [3223-minimum-length-of-string-after-operations](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3223-minimum-length-of-string-after-operations) |
 ## Number Theory
@@ -80,6 +83,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3019-number-of-changing-keys](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3019-number-of-changing-keys) |
 | [3110-score-of-a-string](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3110-score-of-a-string) |
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
@@ -121,6 +125,7 @@
 ## Sorting
 |  |
 | ------- |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
