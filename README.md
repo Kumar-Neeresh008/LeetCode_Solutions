@@ -12,6 +12,7 @@
 | [3012-minimize-length-of-array-using-operations](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3012-minimize-length-of-array-using-operations) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Stack
 |  |
@@ -40,6 +41,7 @@
 | [3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3206-alternating-groups-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3206-alternating-groups-i) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
@@ -51,6 +53,7 @@
 | [3046-split-the-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3046-split-the-array) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3223-minimum-length-of-string-after-operations](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3223-minimum-length-of-string-after-operations) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 ## Greedy
 |  |
 | ------- |
