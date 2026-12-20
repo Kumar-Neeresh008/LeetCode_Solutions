@@ -17,6 +17,7 @@
 ## Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3174-clear-digits](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3174-clear-digits) |
 ## Array
@@ -24,6 +25,7 @@
 | ------- |
 | [0848-shifting-letters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/0848-shifting-letters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2256-minimum-average-difference) |
 | [3002-maximum-size-of-a-set-after-removals](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3002-maximum-size-of-a-set-after-removals) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -158,4 +160,8 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
