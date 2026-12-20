@@ -13,6 +13,7 @@
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Stack
 |  |
@@ -108,6 +109,7 @@
 | [3174-clear-digits](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3174-clear-digits) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3271-hash-divided-string](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3271-hash-divided-string) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -143,6 +145,7 @@
 |  |
 | ------- |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Queue
 |  |
 | ------- |
@@ -164,4 +167,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Recursion
+|  |
+| ------- |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 <!---LeetCode Topics End-->
