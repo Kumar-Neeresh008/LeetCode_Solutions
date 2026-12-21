@@ -100,6 +100,7 @@
 | [3223-minimum-length-of-string-after-operations](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3223-minimum-length-of-string-after-operations) |
 | [3271-hash-divided-string](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3271-hash-divided-string) |
 | [3330-find-the-original-typed-string-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3330-find-the-original-typed-string-i) |
+| [3340-check-balanced-string](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3340-check-balanced-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
