@@ -1,0 +1,22 @@
+class Solution {
+    public int minDeletion(String s, int k) {
+        int[] freq=new int[26];
+        for(int i=0; i<s.length(); i++){
+            freq[s.charAt(i)-'a']++;
+        }
+        Arrays.sort(freq);
+        int d=0;
+        for(int i=0; i<26; i++){
+            if(freq[i]!=0){
+                d=26-i;
+                break;
+            }
+        }
+        if(d<=0) return 0;
+        int ans=0;
+        for(int i=26-d; i<26-k; i++){
+            ans+=freq[i];
+        }
+        return ans;
+    }
+}
