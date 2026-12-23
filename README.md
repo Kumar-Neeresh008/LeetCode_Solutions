@@ -46,6 +46,7 @@
 | [3206-alternating-groups-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3206-alternating-groups-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3392-count-subarrays-of-length-three-with-a-condition) |
+| [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
@@ -58,6 +59,7 @@
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3223-minimum-length-of-string-after-operations](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3223-minimum-length-of-string-after-operations) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
