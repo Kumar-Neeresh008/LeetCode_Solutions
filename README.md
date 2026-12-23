@@ -45,6 +45,7 @@
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3206-alternating-groups-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3206-alternating-groups-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3392-count-subarrays-of-length-three-with-a-condition) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
