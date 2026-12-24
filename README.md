@@ -8,6 +8,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/0319-bulb-switcher) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3012-minimize-length-of-array-using-operations](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3012-minimize-length-of-array-using-operations) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -185,4 +186,8 @@
 |  |
 | ------- |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
