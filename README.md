@@ -50,6 +50,7 @@
 | [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3392-count-subarrays-of-length-three-with-a-condition) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
+| [3423-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3423-maximum-difference-between-adjacent-elements-in-a-circular-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
