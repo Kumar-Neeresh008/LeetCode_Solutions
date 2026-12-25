@@ -49,6 +49,7 @@
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3392-count-subarrays-of-length-three-with-a-condition) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
+| [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
@@ -75,6 +76,7 @@
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii) |
+| [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting
@@ -136,6 +138,7 @@
 | ------- |
 | [3033-modify-the-matrix](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3033-modify-the-matrix) |
 | [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3070-count-submatrices-with-top-left-element-and-sum-less-than-k) |
+| [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 ## Two Pointers
 |  |
 | ------- |
