@@ -52,6 +52,7 @@
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 | [3423-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3423-maximum-difference-between-adjacent-elements-in-a-circular-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -65,6 +66,7 @@
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -126,6 +128,7 @@
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3271-hash-divided-string](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3271-hash-divided-string) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
+| [3842-toggle-light-bulbs](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -160,6 +163,7 @@
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
