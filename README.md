@@ -52,6 +52,7 @@
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 | [3423-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3423-maximum-difference-between-adjacent-elements-in-a-circular-array) |
+| [3522-calculate-score-after-performing-instructions](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3522-calculate-score-after-performing-instructions) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
@@ -66,6 +67,7 @@
 | [3223-minimum-length-of-string-after-operations](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3223-minimum-length-of-string-after-operations) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
+| [3522-calculate-score-after-performing-instructions](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3522-calculate-score-after-performing-instructions) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
@@ -117,6 +119,7 @@
 | [3271-hash-divided-string](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3271-hash-divided-string) |
 | [3330-find-the-original-typed-string-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3330-find-the-original-typed-string-i) |
 | [3340-check-balanced-string](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3340-check-balanced-string) |
+| [3522-calculate-score-after-performing-instructions](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3522-calculate-score-after-performing-instructions) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3894-traffic-signal-color) |
@@ -130,6 +133,7 @@
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3271-hash-divided-string](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3271-hash-divided-string) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
+| [3522-calculate-score-after-performing-instructions](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3522-calculate-score-after-performing-instructions) |
 | [3842-toggle-light-bulbs](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
