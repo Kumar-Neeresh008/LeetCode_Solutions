@@ -123,6 +123,7 @@
 | [3271-hash-divided-string](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3271-hash-divided-string) |
 | [3330-find-the-original-typed-string-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3330-find-the-original-typed-string-i) |
 | [3340-check-balanced-string](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3340-check-balanced-string) |
+| [3517-smallest-palindromic-rearrangement-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3522-calculate-score-after-performing-instructions](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3522-calculate-score-after-performing-instructions) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -172,6 +173,7 @@
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3517-smallest-palindromic-rearrangement-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3842-toggle-light-bulbs) |
@@ -209,4 +211,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/0319-bulb-switcher) |
+## Counting Sort
+|  |
+| ------- |
+| [3517-smallest-palindromic-rearrangement-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 <!---LeetCode Topics End-->
