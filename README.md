@@ -29,6 +29,7 @@
 | [0848-shifting-letters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/0848-shifting-letters) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2256-minimum-average-difference) |
 | [3002-maximum-size-of-a-set-after-removals](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3002-maximum-size-of-a-set-after-removals) |
@@ -59,6 +60,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3002-maximum-size-of-a-set-after-removals](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3002-maximum-size-of-a-set-after-removals) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -89,6 +91,7 @@
 |  |
 | ------- |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3046-split-the-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3046-split-the-array) |
@@ -107,6 +110,7 @@
 | [1529-minimum-suffix-flips](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/1529-minimum-suffix-flips) |
 | [1844-replace-all-digits-with-characters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
