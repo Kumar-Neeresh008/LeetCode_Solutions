@@ -61,6 +61,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3002-maximum-size-of-a-set-after-removals](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3002-maximum-size-of-a-set-after-removals) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -111,6 +112,7 @@
 | [0848-shifting-letters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/0848-shifting-letters) |
 | [1446-consecutive-characters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/1446-consecutive-characters) |
 | [1529-minimum-suffix-flips](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/1529-minimum-suffix-flips) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Kumar-Neeresh008/LeetCode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
